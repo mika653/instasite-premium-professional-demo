@@ -56,7 +56,7 @@ const Clinics = () => {
               {clinic.affiliations.map(aff => (
                 <span key={aff} className="px-3 py-1 bg-salmon-50 text-salmon-600 text-xs font-bold rounded-full uppercase tracking-tighter">
                   {aff}
-                </div>
+                </span>
               ))}
             </div>
           </div>
