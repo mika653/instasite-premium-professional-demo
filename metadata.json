@@ -1,0 +1,7 @@
+{
+  "name": "InstaSite™ - Premium Professional Demo",
+  "description": "A high-end, modular website system for doctors and licensed professionals, demonstrating instant credibility and quiet luxury.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
