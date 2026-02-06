@@ -9,7 +9,7 @@ const Clinics = () => {
     <div className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div className="max-w-3xl mb-16">
         <ModularBadge label="Clinic Information Module" />
-        <h1 className="text-5xl font-bold mb-6">Our Practices</h1>
+        <h1 className="text-3xl sm:text-5xl font-bold mb-6">Our Practices</h1>
         <p className="text-xl text-stone-500 leading-relaxed">
           Dr. Maria Santos maintains hospital affiliations and private clinic schedules across Metro Manila’s premier medical districts.
         </p>

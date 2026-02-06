@@ -262,7 +262,7 @@ const Home = () => {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <ModularBadge label="Global CTA Module" />
           <h2 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">Start your path to better health today.</h2>
-          <p className="text-salmon-200/70 text-lg mb-12 max-w-2xl mx-auto">
+          <p className="text-white/80 text-lg mb-12 max-w-2xl mx-auto">
             Book an appointment online instantly. Select your preferred clinic and time slot in less than 2 minutes.
           </p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">

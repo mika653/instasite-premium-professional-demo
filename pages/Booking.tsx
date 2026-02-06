@@ -22,7 +22,7 @@ const Booking = () => {
         <div className="p-8 lg:p-12 border-b border-salmon-100 bg-gradient-to-r from-salmon-600 to-salmon-700 text-white relative">
           <ModularBadge label="Booking Engine Module" />
           <h1 className="text-3xl font-bold mb-2">Request an Appointment</h1>
-          <p className="text-stone-400">Complete the steps below and our clinic secretary will confirm within 24 hours.</p>
+          <p className="text-white/70">Complete the steps below and our clinic secretary will confirm within 24 hours.</p>
           
           {/* Progress Indicator */}
           <div className="mt-8 flex gap-2">
