@@ -10,7 +10,7 @@ const Clinics = () => {
       <div className="max-w-3xl mb-16">
         <ModularBadge label="Clinic Information Module" />
         <h1 className="text-3xl sm:text-5xl font-bold mb-6">Our Practices</h1>
-        <p className="text-xl text-stone-500 leading-relaxed">
+        <p className="text-xl text-stone-600 leading-relaxed">
           Dr. Maria Santos maintains hospital affiliations and private clinic schedules across Metro Manila’s premier medical districts.
         </p>
       </div>
@@ -26,7 +26,7 @@ const Clinics = () => {
                   <MapPin size={20} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-sm uppercase tracking-wider text-stone-400 mb-1">Location</h4>
+                  <h4 className="font-semibold text-sm uppercase tracking-wider text-stone-500 mb-1">Location</h4>
                   <p className="text-stone-800 font-medium">{clinic.address}</p>
                 </div>
               </div>
@@ -36,7 +36,7 @@ const Clinics = () => {
                   <Clock size={20} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-sm uppercase tracking-wider text-stone-400 mb-1">Clinic Hours</h4>
+                  <h4 className="font-semibold text-sm uppercase tracking-wider text-stone-500 mb-1">Clinic Hours</h4>
                   <p className="text-stone-800 font-medium">{clinic.hours}</p>
                 </div>
               </div>
@@ -46,7 +46,7 @@ const Clinics = () => {
                   <Phone size={20} />
                 </div>
                 <div>
-                  <h4 className="font-semibold text-sm uppercase tracking-wider text-stone-400 mb-1">Direct Line</h4>
+                  <h4 className="font-semibold text-sm uppercase tracking-wider text-stone-500 mb-1">Direct Line</h4>
                   <p className="text-stone-800 font-medium">{clinic.phone}</p>
                 </div>
               </div>
@@ -69,7 +69,7 @@ const Clinics = () => {
         <div className="grid md:grid-cols-2 gap-16 items-center">
           <div>
             <h2 className="text-4xl font-bold mb-6">Accepted Payments & Insurance</h2>
-            <p className="text-stone-500 text-lg leading-relaxed mb-8">
+            <p className="text-stone-600 text-lg leading-relaxed mb-8">
               We aim to make your visit as smooth as possible. We accept a variety of payment methods and coordinate directly with major Filipino HMOs.
             </p>
             <div className="grid grid-cols-2 gap-4">
@@ -95,7 +95,7 @@ const Clinics = () => {
                <div className="text-center font-bold italic tracking-tighter text-2xl text-stone-300">MEDICARD</div>
                <div className="text-center font-bold italic tracking-tighter text-2xl text-stone-300">PHILCARE</div>
             </div>
-            <p className="text-xs text-stone-400 text-center italic">Please present a valid ID and LOA upon arrival.</p>
+            <p className="text-xs text-stone-500 text-center italic">Please present a valid ID and LOA upon arrival.</p>
           </div>
         </div>
       </section>

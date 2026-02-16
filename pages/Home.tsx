@@ -27,7 +27,7 @@ const Home = () => {
               <h1 className="text-5xl lg:text-7xl font-bold text-stone-900 leading-[1.1] mb-6">
                 Empowering your health with <span className="italic serif">expertise</span> and <span className="italic serif">compassion</span>.
               </h1>
-              <p className="text-xl text-stone-500 mb-10 leading-relaxed max-w-xl">
+              <p className="text-xl text-stone-600 mb-10 leading-relaxed max-w-xl">
                 Dr. Maria Santos provides premium, patient-centric internal medicine in Metro Manila. 
                 Modern care built on a foundation of trust and professional authority.
               </p>
@@ -66,7 +66,7 @@ const Home = () => {
                   <Award size={24} />
                 </div>
                 <div>
-                  <p className="text-xs font-bold text-stone-400 uppercase tracking-widest">Certified By</p>
+                  <p className="text-xs font-bold text-stone-500 uppercase tracking-widest">Certified By</p>
                   <p className="font-bold text-stone-900 leading-none mt-1 text-sm">PH Board of Medicine</p>
                 </div>
               </div>
@@ -82,19 +82,19 @@ const Home = () => {
       <div className="bg-white border-y border-stone-100 py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-wrap justify-center md:justify-between items-center gap-8 opacity-60">
-            <div className="flex items-center gap-2 font-medium text-stone-500">
+            <div className="flex items-center gap-2 font-medium text-stone-600">
               <CheckCircle2 size={20} className="text-salmon-400" />
               <span>15+ Years Experience</span>
             </div>
-            <div className="flex items-center gap-2 font-medium text-stone-500">
+            <div className="flex items-center gap-2 font-medium text-stone-600">
               <CheckCircle2 size={20} className="text-salmon-400" />
               <span>Board Certified Internal Med</span>
             </div>
-            <div className="flex items-center gap-2 font-medium text-stone-500">
+            <div className="flex items-center gap-2 font-medium text-stone-600">
               <CheckCircle2 size={20} className="text-salmon-400" />
               <span>St. Luke's Affiliated</span>
             </div>
-            <div className="flex items-center gap-2 font-medium text-stone-500">
+            <div className="flex items-center gap-2 font-medium text-stone-600">
               <CheckCircle2 size={20} className="text-salmon-400" />
               <span>HMO Accredited</span>
             </div>
@@ -114,11 +114,11 @@ const Home = () => {
             />
             <div className="absolute -bottom-6 -right-6 bg-salmon-600 text-white p-8 rounded-2xl hidden lg:block">
               <p className="serif italic text-2xl mb-1">"Compassion is the heart of medicine."</p>
-              <p className="text-xs uppercase tracking-widest text-stone-400">— {DOCTOR_NAME}</p>
+              <p className="text-xs uppercase tracking-widest text-stone-500">— {DOCTOR_NAME}</p>
             </div>
           </div>
           <div>
-            <span className="text-stone-400 font-semibold tracking-widest uppercase text-xs mb-4 block">Meet Your Doctor</span>
+            <span className="text-stone-500 font-semibold tracking-widest uppercase text-xs mb-4 block">Meet Your Doctor</span>
             <h2 className="text-4xl lg:text-5xl font-bold mb-8 leading-tight">Quiet luxury meets world-class healthcare.</h2>
             <div className="space-y-6 text-stone-600 leading-relaxed text-lg">
               <p>
@@ -148,7 +148,7 @@ const Home = () => {
             <div className="max-w-xl">
               <ModularBadge label="Service Grid Module" />
               <h2 className="text-4xl font-bold mb-4">Core Medical Services</h2>
-              <p className="text-stone-500 text-lg">Structured for easy editing and scalability to suit any medical specialty.</p>
+              <p className="text-stone-600 text-lg">Structured for easy editing and scalability to suit any medical specialty.</p>
             </div>
             <Link to="/services" className="hidden sm:flex items-center gap-2 text-stone-900 font-medium group">
               View all services <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
@@ -162,7 +162,7 @@ const Home = () => {
                    <CheckCircle2 size={24} />
                 </div>
                 <h3 className="text-2xl font-bold mb-4">{service.title}</h3>
-                <p className="text-stone-500 leading-relaxed mb-8">{service.description}</p>
+                <p className="text-stone-600 leading-relaxed mb-8">{service.description}</p>
                 <Link to={`/services#${service.id}`} className="text-stone-900 text-sm font-bold flex items-center gap-1">
                   Learn more <ArrowRight size={14} />
                 </Link>
@@ -180,7 +180,7 @@ const Home = () => {
               <ModularBadge label="Dynamic Carousel Module" />
             </div>
             <h2 className="text-4xl font-bold mb-4">Patient Experiences</h2>
-            <p className="text-stone-500 text-lg max-w-2xl mx-auto">
+            <p className="text-stone-600 text-lg max-w-2xl mx-auto">
               Real feedback from individuals and families under Dr. Santos's care.
             </p>
           </div>
@@ -190,7 +190,7 @@ const Home = () => {
             <div className="absolute top-1/2 -translate-y-1/2 -left-4 lg:-left-20 z-10">
               <button 
                 onClick={prevTestimonial}
-                className="p-4 rounded-full border border-stone-100 text-stone-400 hover:text-salmon-500 hover:border-salmon-500 transition-all bg-white shadow-sm"
+                className="p-4 rounded-full border border-stone-100 text-stone-500 hover:text-salmon-500 hover:border-salmon-500 transition-all bg-white shadow-sm"
                 aria-label="Previous testimonial"
               >
                 <ChevronLeft size={24} />
@@ -199,7 +199,7 @@ const Home = () => {
             <div className="absolute top-1/2 -translate-y-1/2 -right-4 lg:-right-20 z-10">
               <button 
                 onClick={nextTestimonial}
-                className="p-4 rounded-full border border-stone-100 text-stone-400 hover:text-salmon-500 hover:border-salmon-500 transition-all bg-white shadow-sm"
+                className="p-4 rounded-full border border-stone-100 text-stone-500 hover:text-salmon-500 hover:border-salmon-500 transition-all bg-white shadow-sm"
                 aria-label="Next testimonial"
               >
                 <ChevronRight size={24} />
@@ -234,7 +234,7 @@ const Home = () => {
                     )}
                     <div>
                       <h4 className="font-bold text-stone-900 text-lg">{testimonial.author}</h4>
-                      <p className="text-xs text-stone-400 uppercase tracking-widest font-semibold">{testimonial.title}</p>
+                      <p className="text-xs text-stone-500 uppercase tracking-widest font-semibold">{testimonial.title}</p>
                     </div>
                   </div>
                 </div>

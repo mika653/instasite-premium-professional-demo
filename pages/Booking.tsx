@@ -45,7 +45,7 @@ const Booking = () => {
                   <h3 className="text-xl font-bold">Step 1: Contact Information</h3>
                   <div className="space-y-4">
                     <div className="relative">
-                      <User className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-400" size={18} />
+                      <User className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-500" size={18} />
                       <input 
                         type="text" 
                         placeholder="Full Name" 
@@ -55,7 +55,7 @@ const Booking = () => {
                       />
                     </div>
                     <div className="relative">
-                      <Mail className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-400" size={18} />
+                      <Mail className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-500" size={18} />
                       <input 
                         type="email" 
                         placeholder="Email Address" 
@@ -65,7 +65,7 @@ const Booking = () => {
                       />
                     </div>
                     <div className="relative">
-                      <Phone className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-400" size={18} />
+                      <Phone className="absolute left-4 top-1/2 -translate-y-1/2 text-stone-500" size={18} />
                       <input 
                         type="tel" 
                         placeholder="Mobile Number (+63)" 
@@ -102,7 +102,7 @@ const Booking = () => {
                 <div className="space-y-6">
                   <h3 className="text-xl font-bold">Step 3: Reason for Visit</h3>
                   <div className="relative">
-                    <MessageSquare className="absolute left-4 top-6 text-stone-400" size={18} />
+                    <MessageSquare className="absolute left-4 top-6 text-stone-500" size={18} />
                     <textarea 
                       rows={4}
                       placeholder="Briefly describe your medical concern (Optional)" 
@@ -111,7 +111,7 @@ const Booking = () => {
                       onChange={(e) => setFormData({...formData, reason: e.target.value})}
                     />
                   </div>
-                  <p className="text-xs text-stone-400 leading-relaxed">
+                  <p className="text-xs text-stone-500 leading-relaxed">
                     By submitting, you agree to our data privacy policy in compliance with the Philippines Data Privacy Act of 2012.
                   </p>
                 </div>
@@ -119,7 +119,7 @@ const Booking = () => {
 
               <div className="pt-4 flex justify-between items-center">
                 {step > 1 && (
-                  <button onClick={() => setStep(step - 1)} className="text-stone-400 font-bold px-4 py-2 hover:text-stone-600">
+                  <button onClick={() => setStep(step - 1)} className="text-stone-500 font-bold px-4 py-2 hover:text-stone-600">
                     Back
                   </button>
                 )}
@@ -141,7 +141,7 @@ const Booking = () => {
                 <CheckCircle size={40} className="text-salmon-500" />
               </div>
               <h3 className="text-2xl font-bold mb-2">Request Received</h3>
-              <p className="text-stone-500 mb-8 max-w-sm mx-auto">
+              <p className="text-stone-600 mb-8 max-w-sm mx-auto">
                 Thank you, {formData.name}. Our clinic staff will review your request and contact you via phone shortly.
               </p>
               <button 

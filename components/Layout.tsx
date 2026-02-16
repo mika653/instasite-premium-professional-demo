@@ -24,7 +24,7 @@ const Navbar = () => {
         <div className="flex justify-between h-20 items-center">
           <Link to="/" className="flex flex-col">
             <span className="serif text-xl font-bold text-stone-900 tracking-tight">InstaSite™ Elite</span>
-            <span className="text-[11px] uppercase tracking-[0.2em] text-stone-400 -mt-1 font-medium">Premium Digital Front Desk</span>
+            <span className="text-[11px] uppercase tracking-[0.2em] text-stone-500 -mt-1 font-medium">Premium Digital Front Desk</span>
           </Link>
 
           {/* Desktop Nav */}
@@ -34,7 +34,7 @@ const Navbar = () => {
                 key={link.path}
                 to={link.path}
                 className={`text-sm font-medium transition-colors ${
-                  isActive(link.path) ? 'text-salmon-600' : 'text-stone-500 hover:text-salmon-600'
+                  isActive(link.path) ? 'text-salmon-600' : 'text-stone-600 hover:text-salmon-600'
                 }`}
               >
                 {link.name}
@@ -51,7 +51,7 @@ const Navbar = () => {
 
           {/* Mobile Menu Button */}
           <div className="md:hidden">
-            <button onClick={() => setIsOpen(!isOpen)} className="text-stone-500">
+            <button onClick={() => setIsOpen(!isOpen)} className="text-stone-600">
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
           </div>
@@ -90,18 +90,18 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
         <div className="col-span-1 md:col-span-2">
           <h2 className="serif text-2xl font-bold mb-4">{DOCTOR_NAME}</h2>
-          <p className="text-stone-500 max-w-sm text-sm leading-relaxed mb-6">
+          <p className="text-stone-600 max-w-sm text-sm leading-relaxed mb-6">
             Providing premium medical care with a focus on trust, transparency, and patient comfort.
             Serving the Metro Manila community with excellence for over 15 years.
           </p>
           <div className="flex space-x-4">
-            <span className="text-[11px] font-bold text-stone-400 border border-stone-300 px-2 py-1 rounded">InstaSite™ Elite</span>
-            <span className="text-[11px] font-bold text-stone-400 border border-stone-300 px-2 py-1 rounded">PREMIUM TIER</span>
+            <span className="text-[11px] font-bold text-stone-500 border border-stone-300 px-2 py-1 rounded">InstaSite™ Elite</span>
+            <span className="text-[11px] font-bold text-stone-500 border border-stone-300 px-2 py-1 rounded">PREMIUM TIER</span>
           </div>
         </div>
         <div>
           <h3 className="font-semibold text-stone-900 mb-4">Practice</h3>
-          <ul className="space-y-2 text-sm text-stone-500">
+          <ul className="space-y-2 text-sm text-stone-600">
             <li><Link to="/about" className="hover:text-stone-900">Professional Bio</Link></li>
             <li><Link to="/services" className="hover:text-stone-900">Medical Services</Link></li>
             <li><Link to="/clinics" className="hover:text-stone-900">Clinic Locations</Link></li>
@@ -110,7 +110,7 @@ const Footer = () => (
         </div>
         <div>
           <h3 className="font-semibold text-stone-900 mb-4">Support</h3>
-          <ul className="space-y-2 text-sm text-stone-500">
+          <ul className="space-y-2 text-sm text-stone-600">
             <li><Link to="/contact" className="hover:text-stone-900">Contact Us</Link></li>
             <li><Link to="/book" className="hover:text-stone-900">Book Online</Link></li>
             <li><span className="hover:text-stone-900 cursor-pointer">Privacy Policy</span></li>
@@ -118,7 +118,7 @@ const Footer = () => (
           </ul>
         </div>
       </div>
-      <div className="pt-8 border-t border-stone-200 flex flex-col md:flex-row justify-between items-center text-xs text-stone-400">
+      <div className="pt-8 border-t border-stone-200 flex flex-col md:flex-row justify-between items-center text-xs text-stone-500">
         <p>© 2024 InstaSite™ Platform. All rights reserved. Demo Content for Presentation Purposes.</p>
         <div className="mt-4 md:mt-0 flex gap-4">
           <span className="hover:text-stone-600 cursor-pointer">Powered by InstaSite™</span>
